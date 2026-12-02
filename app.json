@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "maths-game",
-    "slug": "maths-game",
+    "name": "mohameds app",
+    "slug": "mohameds app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -19,6 +19,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }

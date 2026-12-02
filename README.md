@@ -1,6 +1,6 @@
 # Maths Owl
 
-A mental maths game for children aged 5–7 (BTEC Unit 17.2), built with React Native + Expo Router.
+A fun maths game for children aged 5–7 (Unit 17.2), built with React Native + Expo Router.
 
 ## Run it
 

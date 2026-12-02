@@ -29,3 +29,4 @@ src/logic/
 
 - [ ] Hints: try again after a wrong answer, with an emoji picture hint
 - [ ] Vibration on right/wrong answers (`Vibration` from react-native)
+# maths-game
